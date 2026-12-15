@@ -14,9 +14,9 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '9.0.x'
-      - run: dotnet restore DriveVault.sln
-      - run: dotnet build DriveVault.sln -c Release --no-restore
-      - run: dotnet test DriveVault.sln -c Release --no-build --verbosity normal
+      - run: dotnet restore DriveVault.slnx
+      - run: dotnet build DriveVault.slnx -c Release --no-restore
+      - run: dotnet test DriveVault.slnx -c Release --no-build --verbosity normal
 
   frontend:
     runs-on: ubuntu-latest

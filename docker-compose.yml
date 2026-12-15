@@ -8,7 +8,7 @@ services:
       POSTGRES_USER: ${POSTGRES_USER:-drivevault}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-drivevault_dev_pw}
     ports:
-      - "${POSTGRES_PORT:-5439}:5432"
+      - "127.0.0.1:${POSTGRES_PORT:-5439}:5432"
     volumes:
       - drivevault_pgdata:/var/lib/postgresql/data
     healthcheck:
@@ -34,7 +34,7 @@ services:
       GoogleAuth__ClientSecret: ${GOOGLE_CLIENT_SECRET:-}
       GoogleAuth__PublicBaseUrl: ${PUBLIC_BASE_URL:-http://localhost:8080}
     ports:
-      - "8080:8080"
+      - "127.0.0.1:${API_PORT:-8080}:8080"
     volumes:
       - drivevault_demo_storage:/app/demo-storage
       - drivevault_dataprotection_keys:/app/keys

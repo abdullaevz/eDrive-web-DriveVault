@@ -7,6 +7,7 @@ import {
   unlockVaultWithRecoveryKey,
 } from '../crypto/vaultCrypto';
 import { api } from '../api/client';
+import { PreviewBanner } from './PreviewBanner';
 
 interface VaultLockViewProps {
   user: UserProfile;
@@ -128,7 +129,9 @@ export function VaultLockView({ user, onUnlocked, onLogout }: VaultLockViewProps
   if (pendingSetup) {
     return (
       <div className="min-h-screen flex items-center justify-center p-6">
-        <div className="w-full max-w-lg bg-[#101622] border border-slate-800 rounded-2xl p-7 shadow-2xl space-y-5">
+        <div className="w-full max-w-lg space-y-4">
+          <PreviewBanner />
+          <div className="bg-[#101622] border border-slate-800 rounded-2xl p-7 shadow-2xl space-y-5">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400">
               <ShieldCheck className="w-5 h-5" />
@@ -180,6 +183,7 @@ export function VaultLockView({ user, onUnlocked, onLogout }: VaultLockViewProps
           >
             Enter Encrypted Vault
           </button>
+          </div>
         </div>
       </div>
     );
@@ -187,7 +191,9 @@ export function VaultLockView({ user, onUnlocked, onLogout }: VaultLockViewProps
 
   return (
     <div className="min-h-screen flex items-center justify-center p-6">
-      <div className="w-full max-w-md bg-[#101622] border border-slate-800 rounded-2xl p-7 shadow-2xl space-y-5">
+      <div className="w-full max-w-md space-y-4">
+        <PreviewBanner />
+        <div className="bg-[#101622] border border-slate-800 rounded-2xl p-7 shadow-2xl space-y-5">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400">
@@ -331,6 +337,7 @@ export function VaultLockView({ user, onUnlocked, onLogout }: VaultLockViewProps
             </button>
           </form>
         )}
+        </div>
       </div>
     </div>
   );

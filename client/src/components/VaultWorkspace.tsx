@@ -30,6 +30,7 @@ import {
   rewrapVaultKeyForNewPassword,
 } from '../crypto/vaultCrypto';
 import { api } from '../api/client';
+import { PreviewBanner } from './PreviewBanner';
 
 interface VaultWorkspaceProps {
   user: UserProfile;
@@ -386,6 +387,7 @@ export function VaultWorkspace({
 
       {/* Main Content */}
       <main className="flex-1 max-w-6xl w-full mx-auto p-6 space-y-5">
+        <PreviewBanner />
         {/* Notifications */}
         {statusMessage && (
           <div className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs">

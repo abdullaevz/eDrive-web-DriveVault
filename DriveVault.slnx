@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DriveVault.Api/DriveVault.Api.csproj" />
+    <Project Path="src/DriveVault.Business/DriveVault.Business.csproj" />
+    <Project Path="src/DriveVault.DataAccess/DriveVault.DataAccess.csproj" />
+    <Project Path="src/DriveVault.Entities/DriveVault.Entities.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DriveVault.Business.UnitTests/DriveVault.Business.UnitTests.csproj" />
+  </Folder>
+</Solution>

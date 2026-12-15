@@ -1,0 +1,45 @@
+# .NET / Visual Studio / Rider
+bin/
+obj/
+out/
+TestResults/
+*.user
+*.suo
+*.cache
+*.userosscache
+*.sln.docstates
+.vs/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.nupkg
+*.snupkg
+
+# Frontend (React / Vite / Node)
+node_modules/
+client/dist/
+client/.vite/
+src/DriveVault.Api/wwwroot/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local runtime data, keys & secrets
+demo-storage/
+src/DriveVault.Api/demo-storage/
+keys/
+src/DriveVault.Api/keys/
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+appsettings.*.local.json
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
